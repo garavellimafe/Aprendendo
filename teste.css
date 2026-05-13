@@ -1,0 +1,55 @@
+body {
+    margin: 30px;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.menu a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+
+}
+
+.menu a:hover {
+    color: rgb(53, 78, 109);
+    text-decoration: none;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.banner {
+    text-align: center;
+}
+
+.tituloprodutos {
+    text-align: center;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.lista-produtos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+}
+.produto {
+    width: 20%;
+    background-color: rgb(61, 70, 105);
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
